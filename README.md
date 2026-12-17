@@ -36,6 +36,7 @@
 
 ## 📫 Контакты
 
-Открыт к предложениям о работе на позиции **Junior Frontend Developer**.
+Открыт к предложениям о работе на позиции Junior Frontend Developer.
 
-Контакты для связи: *добавлю после согласования*.
+- 💬 [Telegram](https://t.me/TechByteSo)
+- 🌐 [ВКонтакте](https://vk.ru/techbyteso)
